@@ -1,2 +1,2 @@
-# SPOTIFY-MOCKUP
-Spotify UI mockup design
+# BUTTONS-EXAMPLE-PROJECT
+Buttons mockup project designs
